@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electronics Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Welcome to Esmail Electronics Maintenance & Shop</h1>
+
+  <h2>Products for Sale</h2>
+  <div id="products"></div>
+
+  <h2>Submit a Repair Request</h2>
+  <form id="repairForm">
+    <input type="text" name="customerName" placeholder="Your Name" required />
+    <input type="text" name="device" placeholder="Device Name" required />
+    <input type="text" name="issue" placeholder="Issue" required />
+    <select name="serviceType">
+      <option value="shop">Bring to Shop</option>
+      <option value="home">Home Service</option>
+    </select>
+    <button type="submit">Submit Repair</button>
+  </form>
+
+  <h2>Existing Repairs</h2>
+  <div id="repairs"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

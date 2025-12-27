@@ -1,0 +1,11 @@
+{
+  "name": "electronics-frontend",
+  "version": "1.0.0",
+  "description": "Frontend for Electronics Maintenance & Shop",
+  "scripts": {
+    "start": "live-server"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.0"
+  }
+}
